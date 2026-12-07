@@ -54,4 +54,4 @@ Check with IT before making the repository or Pages site public.
 
 - **Font:** Sofia Pro loads from the Lifeway Adobe Fonts kit (`https://use.typekit.net/hir8vns.css`) in every page's `<head>`. If text falls back to Helvetica/Arial, add the site's domain (e.g. `lwcroasdaile.github.io`) to the kit's allowed domains in Adobe Fonts.
 - **Images:** replace the placeholders in `assets/img/` (same file names). See `IMAGES.md`.
-- **Icons** use Font Awesome 6 Free from cdnjs. The Figma file uses Font Awesome Pro (light/regular), so a few icons are slightly heavier.
+- **Icons** use the Lifeway Font Awesome Pro kit (`kit.fontawesome.com/bdad0f14a4.js`), with the same styles as Figma (mostly Regular; Solid for user, info, check and alert). If icons don't show on GitHub Pages, add the site's domain to the kit's allowed domains.

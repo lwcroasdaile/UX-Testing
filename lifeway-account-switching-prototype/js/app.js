@@ -41,13 +41,13 @@
       ],
       switchTo: {
         title: CHURCH.name, sub: "Church orders",
-        avatar: '<span class="avatar avatar--md avatar--church" aria-hidden="true"><i class="fa-solid fa-church"></i></span>',
+        avatar: '<span class="avatar avatar--md avatar--church" aria-hidden="true"><i class="fa-regular fa-church"></i></span>',
         href: "../church/order-history.html"
       }
     },
     church: {
       shoppingFor: CHURCH.name,
-      avatar: '<span class="avatar avatar--lg avatar--church" aria-hidden="true"><i class="fa-solid fa-church"></i></span>',
+      avatar: '<span class="avatar avatar--lg avatar--church" aria-hidden="true"><i class="fa-regular fa-church"></i></span>',
       groups: [
         { label: "Church account", links: [
           { text: "Order History", page: "order-history" },
@@ -105,7 +105,7 @@
     html += '<div class="menu__divider" role="separator"></div>';
     html += '<div class="menu__you"><span class="avatar avatar--md avatar--neutral" aria-hidden="true">' + USER.initials + '</span>' +
       '<span class="menu__you-text"><span class="menu__you-name">' + USER.name + '</span><span class="menu__you-meta">Signed in</span></span>' +
-      '<a class="menu__signout" href="#" data-noop><i class="fa-solid fa-arrow-right-from-bracket" aria-hidden="true"></i><span>Sign out</span></a></div>';
+      '<a class="menu__signout" href="#" data-noop><i class="fa-regular fa-arrow-right-from-bracket" aria-hidden="true"></i><span>Sign out</span></a></div>';
     html += '</div>';
     return html;
   }
@@ -114,7 +114,7 @@
   function pillHTML() {
     if (mode === "church") {
       return '<button class="pill pill--church" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="account-dropdown">' +
-        '<span class="pill__avatar pill__avatar--church" aria-hidden="true"><i class="fa-solid fa-church"></i></span>' +
+        '<span class="pill__avatar pill__avatar--church" aria-hidden="true"><i class="fa-regular fa-church"></i></span>' +
         '<span class="pill__name">' + esc(CHURCH.name) + '</span>' +
         '<img src="../assets/icons/pill-chevron.svg" width="12" height="7" alt=""></button>';
     }
@@ -144,7 +144,7 @@
 
   function breadcrumbHTML() {
     var root = mode === "church" ? CHURCH.name : "My Account";
-    return '<a href="order-history.html">' + esc(root) + '</a><i class="fa-solid fa-chevron-right" aria-hidden="true"></i><span aria-current="page">' + PAGE_TITLES[page] + '</span>';
+    return '<a href="order-history.html">' + esc(root) + '</a><i class="fa-regular fa-chevron-right" aria-hidden="true"></i><span aria-current="page">' + PAGE_TITLES[page] + '</span>';
   }
 
 
