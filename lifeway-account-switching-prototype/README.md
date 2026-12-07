@@ -52,6 +52,6 @@ Check with IT before making the repository or Pages site public.
 
 ## Before testing
 
-- **Font:** Sofia Pro is licensed. Add your Adobe Fonts kit link where each page says `Sofia Pro: add your Adobe Fonts kit`. Without it, the site falls back to Helvetica/Arial and text will be slightly wider than the Figma design.
+- **Font:** Sofia Pro loads from the Lifeway Adobe Fonts kit (`https://use.typekit.net/hir8vns.css`) in every page's `<head>`. If text falls back to Helvetica/Arial, add the site's domain (e.g. `lwcroasdaile.github.io`) to the kit's allowed domains in Adobe Fonts.
 - **Images:** replace the placeholders in `assets/img/` (same file names). See `IMAGES.md`.
 - **Icons** use Font Awesome 6 Free from cdnjs. The Figma file uses Font Awesome Pro (light/regular), so a few icons are slightly heavier.
